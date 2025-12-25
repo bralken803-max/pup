@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+
+    
+.imya {
+    font-size: 25px;
+    color: rgb(161, 161, 161);
+    display: inline-block;
+    position: relative;
+    left: 6%;
+    transform: translateX(-50%);
+    margin-top: 20px;
+}
+    
+.kvadrat {
+    height: 10px;
+    width: 10px;
+    background-color: rgb(255, 255, 255);
+    border: 2px solid aqua;
+    position: relative;
+    left: 2%;
+    transform: translateX(-50%);
+    margin-top: -40px;
+    margin-bottom: 30px;
+}
+    
+.poisk {
+    font-size: 25px;
+    color: rgb(100, 100, 100);
+    display: flex;
+    position: relative;
+    right: -93%;
+    transform: translateX(-50%);
+    background-color: #c0c0c0;
+    top: -35px;
+    width: 120px;
+    height: 30px;
+}
+    
+.GO1 {
+    font-size: 15px;
+    align-items: center;
+    color: rgb(100, 100, 100);
+    display: flex;
+    position: relative;
+    right: -97%;
+    transform: translateX(-50%);
+    background-color: #00eeff;
+    top: -65px;
+    width: 30px;
+    height: 30px;
+}
+    
+.item {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: 27px;
+    gap: 2px;
+    width: 100%;
+    margin: 0 auto;
+}
+    
+.items {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(201, 201, 201);
+    font-size: clamp(14px, 2vw, 20px);
+    color: rgb(255, 255, 255);
+}
+    
+.Menu {
+    background-color: rgb(150, 150, 150);
+    width: 100%;
+    height: 200px;
+    margin: 20px 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+    
+.mumu1 {
+    font-size: 50px;
+    margin: 0;
+    color: rgb(201, 201, 201);
+}
+    
+.mumu2 {
+    font-size: clamp(16px, 2vw, 20px);
+    margin-top: 10px;
+    color: rgb(199, 199, 199);
+}
+    
+.TETR {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 40px;
+    width: 100%;
+    margin-top: -30px;
+    color: aqua;
+}
+    
+.tete {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(199, 199, 199);
+    font-size: clamp(14px, 2vw, 20px);
+    color: rgb(255, 255, 255);
+}   
+.link1 {
+    margin-left: 180px;
+    margin-top: -20px;
+}
+    
+.link2 {
+    margin-top: -20px;
+    margin-left: 790px;
+}
+    
+.mya1 {
+    background-color: aqua;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+    margin-top: 30px;
+}
+    
+.mya2 {
+        margin-left: 35px;
+        margin-top: -18px;
+}
+.obshi
+          {
+            width: 100%;
+            display:grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+          }
+.left{
+            display: flex;
+            padding:  20px;
+            flex-direction: column;
+            grid-column: 1;
+          }
+.right
+          {
+            display: flex;
+            padding: 20px;
+            flex-direction: column; 
+            grid-column: 2;
+          }
+.left_square, .right_square
+          {
+            width: 500px;
+            height: 150px;
+            background-color: #a9a9a9;
+            border: 5px solid #bbbbbb;
+            outline: 5px solid;
+            outline-color: rgb(124, 124, 124);
+
+          }
+.square
+          {
+            display: flex;
+            gap:20px;
+          }
+.left h3, .right h3
+          {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            position: relative;
+          }
+.left h3::before, .right h3::before
+          {
+            content: "";
+            width: 30px;
+            height: 30px;
+            left: 0;
+            background:#00f7ff;
+
+          }
+.obsh
+          {
+           display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        width: 100%;
+        gap: 50px;
+        padding: 10px;
+        align-items: start;
+        margin-bottom: 10px;
+          }
+.pervi
+        {
+            display: flex;
+            flex-direction: column;
+        }
+.vtoroy
+        {
+            display: flex;
+            flex-direction: column;    
+        }
+.tri
+        {
+            display: flex;
+            flex-direction: column;
+        }
+.pervi h3
+        {
+            position: relative;
+            display: flex;
+            align-items: center;
+            gap: 15px
+        }
+
+.vtoroy h3
+        {
+            position: relative;
+            display: flex;
+            align-items: center;
+            gap: 15px
+        }
+.tri h3
+        {
+            position: relative;
+            display: flex;
+            align-items: center;
+            gap: 15px
+        }
+.pervi h3::before
+        {
+            content: "";
+            width: 25px;
+            height: 25px;
+            left: 0;
+            background-color: #00cfd6;
+        }
+.vtoroy h3::before
+        {
+            content: "";
+            width: 25px;
+            height: 25px;
+            left: 0;
+            background-color: #00cfd6;
+        }
+.tri h3::before
+        {
+            content: "";
+            width: 25px;
+            height: 25px;
+            left: 0;
+            background-color: #00cfd6;
+        }
+.text
+{ 
+        position: relative;
+        flex: 1;  
+        padding-left: 65px
+}
+.text ::before
+{
+            content: "";
+            position: absolute;
+            width: 50px;
+            height: 50px;
+            left: 0;
+            top:  0;
+            background-color: rgb(161, 161, 161);
+            border: 2px solid;
+            border-color: rgb(210, 210, 210);
+            
+}
+.niz h3
+{
+    margin-left: 10px;
+        position: relative;
+        display: flex;
+        position: relative;
+        gap: 15px
+}
+.niz h3::before
+{
+    content: "";
+    width: 25px;
+    height: 25px;
+    left: 0;
+    background-color: #00cfd6;
+}
+.fotki
+{
+    display: flex;
+    justify-content: center; 
+    width: 100%;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    margin-bottom: 50px;
+}
+.bebra img
+{
+    width: 200PX;
+    height: 100px;
+    object-fit: contain;
+    padding: 3px;
+    display: grid;
+
+}
+.fon 
+{
+    display: flex;
+    background-color: grey;
+    color: rgb(226, 226, 226);
+}
+.fon h3
+{
+    margin-left: 20px;
+    display: flex;
+    font-size: 15px
+}
+.fon p 
+{
+    margin-left: 20px;
+    display: flex;
+    flex-direction: column;
+    width: 420px;
+    font-size: 14px;
+}
+.SITEMAP
+{
+margin-left: 200px;
+}
+.SITEMAP p
+{
+    grid-template-columns: repeat(1,1fr);
+    grid-template-rows: repeat(6, 5px);
+    position: relative;
+}
+.puk
+{ margin-left: 60px;
+margin-top: -90px
+}
+
+.neim
+{
+    margin-left: 20px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(2, 50px);
+}
+.socseti img
+{
+    width: 40px;
+    height: 40px;
+}
+.KONEC
+{
+    margin-left: 100px;
+    margin-top: 60px;
+}
+.KONEC h3
+{
+        font-size: 30px;
+}
+.KONEC h3::before
+{
+    content: "";
+    background-color: #00cfd6;
+    height: 20px;
+    width: 20px;
+    left: 0;
+    margin-top: -10px;
+}
+</style>
+<body>
+    <div class="pes">
+        <div class="imya">WHITESQARE</div>
+        <div class="kvadrat"></div>
+        <div class="poisk">Поиск</div>
+        <div class="GO1">GO</div>
+        
+        <div class="item">
+            <div id="ID1" style="background-color: aqua;" class="items">HOME</div>
+            <div class="items">ABAUT US</div>
+            <div class="items">SERVICES</div>
+            <div class="items">PARTNERS</div>
+            <div class="items">CUSTOMERS</div>
+            <div class="items">PROJECTS</div>
+            <div class="items">CAREERS</div>
+            <div class="items">CONTACT</div>
+        </div>
+        
+        <div class="Menu">
+            <div class="mumu1">Camaro</div>
+            <div class="mumu2">Лучшая машина</div>
+        </div>
+        
+        <div class="TETR">
+            <div id="ID1" style="color: aqua;" class="tete">HOME</div>
+            <div class="tete">HOME</div>
+            <div class="tete">HOME</div>
+            <div class="tete">HOME</div>
+        </div>
+        <div class="obshi">
+            <div class="left">
+              <h3>ABOUT WHITESQUARE</h3>
+              <div class="square">
+              <div class="left_square"></div>
+              <p> In ultricies pelientesque massa a porta. Aliquam ipsum enim, hendrerit ut porta nec, ullamcorper et nulla. 
+                  In eget mi dui, sit amet scelerisque nunc. Aenean augue arcu, convallis ac vulputate vitae, molus non lacus. 
+                  Donec hendrerit lacus ac massa ornare hendrerit sagittis lacus tempor. Vivamus et dui et neque accumsan varius 
+                  et ut erat. Enean augue arcu, convallis ac ultrices.</p>
+                  <p class="pp">Read more</p>
+               </div>
+            </div>
+            <div class="right">
+              <h3>A WORD FROM OUR CEO</h3>
+              <div class="square">
+              <div class="right_square"></div>
+                <p>"In ultricies pelientesque massa a porta. Aliquam ipsum enim, hendrerit ut porta nec, ullamcorper et nulla. 
+                    In eget mi dui, sit amet scelerisque nunc. Aenean augue arcu, convallis ac vulputate vitae, molus non lacus. 
+                    Donec hendrerit lacus ac massa ornare hendrerit sagittis lacus tempor. Vivamus et dui et neque accumsan varius 
+                    et ut erat. Enean augue arcu, convallis ac."</p>
+                    <p class="pp">Read more</p>
+                </div>
+            </div>
+          </div>
+        <div class="obsh">
+            <div class="pervi">
+              <h3>SERVICES</h3>
+              <p> Ultricies pellentesque massa a porta. Aliquam ipsum
+                enim, hendrerit ut porta nec, ullamcorper et nulla. In
+                porttitor mi dui, sit amet scelerisque nunc. Aenean augue
+                arcu, convallis ac vulputate vitae, mollis non lectus.
+                Donec hendrerit lacus ac massa ornare hendrerit sagittis
+                lacus tempor. Vivamus et dui et neque accumsan varius
+                ut erat. Aenean augue arcu, convallis ac ultrices.
+                </p>
+                  
+            </div>
+            <div class="vtoroy">
+              <h3>OUR TEAMS</h3>
+              <div class="sqa">
+              <div class="text">
+              <h5>LOREM IPSUM</h5><p>
+               In ultricies pellentesque massa a porta. 
+               Aliquam ipsum enim, hendrerit ut porta nec, ullamcorper et
+              </p>
+              </div>
+              <div class="text">
+              <h5>LOREM IPSUM</h5><p>
+               In ultricies pellentesque massa a porta. 
+               Aliquam ipsum enim, hendrerit ut porta nec, ullamcorper et
+              </p>
+              </div>
+              <div class="text">
+              <h5>LOREM IPSUM</h5><p>
+               In ultricies pellentesque massa a porta. 
+               Aliquam ipsum enim, hendrerit ut porta nec, ullamcorper et
+              </p>
+              </div>
+              </div>
+            </div>
+            <div class="tri">
+              <h3>27/7/365 SUPPORT</h3>
+              <p>In ultricies pellentesque massa a porta. Aliquam ipsum
+                  enim, hendrerit ut porta nec, ullamcorper et nulla. In
+                  porttitor mi dui, sit amet scelerisque nunc.
+                  Ultricies pellentesque massa a porta. Aliquam ipsum
+                  enim, hendrerit ut porta nec, ullamcorper et.
+                  Ultricies pellentesque massa a porta. Aliquam ipsum
+                  enim, hendrerit ut porta nec, ullamcorper et.
+              </p>
+               <p>In ultricies pellentesque massa a porta. Aliquam ipsum
+                  enim, hendrerit ut porta nec, ullamcorper et nulla. In
+                  porttitor mi dui, sit amet scelerisque nunc.
+                  Ultricies pellentesque massa a porta. Aliquam ipsum
+                  enim, hendrerit ut porta nec, ullamcorper et.
+                  Ultricies pellentesque massa a porta. Aliquam ipsum
+                  enim, hendrerit ut porta nec, ullamcorper et.
+                  </p>
+
+            </div>
+        </div>
+
+        <div class="niz"> 
+    <h3>OUR CLIENTS</h3>  
+        </div>
+            <div class="fotki">
+        <div class="bebra"><img src="./2.jpg" alt="Client 2"></div>
+        <div class="bebra"><img src="./3.jpg" alt="Client 3"></div>
+        <div class="bebra"><img src="./4.jpg" alt="Client 4"></div>
+        <div class="bebra"><img src="./5.jpg" alt="Client 5"></div>
+        <div class="bebra"><img src="./6.jpg" alt="Client 6"></div>
+            </div>
+        </div>
+
+        <footer>
+        <div class = "fon">
+        <div class = "TWITTER">
+        <h3>TWITTER FEED</h3>
+        <p>23. oct</p>
+        <p>In ultricies pellentesque massa a porta. Aliquam ipsum
+                  enim, hendrerit ut porta nec, ullamcorper et nulla. In
+                  porttitor mi dui, sit amet scelerisque nunc.
+                  Ultricies pellentesque massa a porta. Aliquam ipsum
+                  enim, hendrerit ut porta nec, ullamcorper et.
+                  Ultricies pellentesque massa a porta. Aliquam ipsum
+                  enim, hendrerit ut porta nec, ullamcorper et.</p>
+        </div>
+        <div class = "SITEMAP">
+        <h3>SITEMAP</h3>
+        <div class = "pik">
+        <p>Home </p>
+        <p>About</p>
+        <p>Services</p>    
+        </div>
+        <div class ="puk">
+        <p>Partners</p>
+        <p>Support</p>
+        <p>Contact</p>
+        </div>    
+        </div>
+
+        <div class ="media">
+        <h3>SOCIAL NETWORKS</h3>
+        <div class = "neim">
+            <div class = "socseti"><img src="./7.png"></div>
+            <div class = "socseti"><img src="./8.png"></div>
+            <div class = "socseti"><img src="./9.png"></div>
+            <div class = "socseti"><img src="./10.png"></div>
+            <div class = "socseti"><img src="./11.png"></div>
+            <div class = "socseti"><img src="./12.png"></div>
+        </div>
+        </div>
+        <div class = "KONEC">
+        <h3>whitesquare</h3>
+        </div>
+        
+
+
+        </footer>   
+        </div>
+
+
+
+
+
+
+
+</body>
+</html>
